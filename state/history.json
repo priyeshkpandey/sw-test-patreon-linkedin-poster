@@ -43,5 +43,14 @@
     "status": "ok",
     "examples_path": "examples/2026-11-05-test-suite-reduction-ai-generated-redundancy",
     "examples_pushed": true
+  },
+  {
+    "slug": "property-based-vs-example-based-testing-llm-generated-code",
+    "date": "2026-12-02",
+    "title": "Property-Based Testing vs Example-Based Tests: Catching Planted Bugs in Simulated LLM-Generated Code",
+    "tone": "question-led",
+    "status": "ok",
+    "examples_path": "examples/2026-12-02-property-based-vs-example-based-testing-llm-generated-code",
+    "examples_pushed": true
   }
 ]
