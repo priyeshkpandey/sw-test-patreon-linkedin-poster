@@ -52,5 +52,14 @@
     "status": "ok",
     "examples_path": "examples/2026-12-02-property-based-vs-example-based-testing-llm-generated-code",
     "examples_pushed": true
+  },
+  {
+    "slug": "targeted-vs-exhaustive-mutation-testing-ai-generated-tests",
+    "date": "2026-12-03",
+    "title": "Observation-Guided Targeted Mutation Testing vs Exhaustive Mutation: Same Kill Power, Fraction of the Cost",
+    "tone": "myth-busting",
+    "status": "ok",
+    "examples_path": "examples/2026-12-03-targeted-vs-exhaustive-mutation-testing-ai-generated-tests",
+    "examples_pushed": true
   }
 ]
