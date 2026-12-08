@@ -61,5 +61,14 @@
     "status": "ok",
     "examples_path": "examples/2026-12-03-targeted-vs-exhaustive-mutation-testing-ai-generated-tests",
     "examples_pushed": true
+  },
+  {
+    "slug": "role-spec-adherence-behavior-fuzzing-vs-static-prompts",
+    "date": "2026-12-08",
+    "title": "Fuzzing for Role-Spec Adherence: Behavior-Mutating Fuzzers vs Static Prompt Suites on a Simulated Role-Constrained Agent",
+    "tone": "contrarian",
+    "status": "ok",
+    "examples_path": "examples/2026-12-08-role-spec-adherence-behavior-fuzzing-vs-static-prompts",
+    "examples_pushed": true
   }
 ]
